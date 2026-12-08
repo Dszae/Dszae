@@ -85,6 +85,8 @@ Learning tools, browser extensions and live-data sites, designed, built and depl
 </tr>
 </table>
 
+Browser tools and utilities in one place: [dszae.is-a.dev](https://dszae.is-a.dev/)
+
 ## Projects
 
 <table>
@@ -116,6 +118,7 @@ Learning tools, browser extensions and live-data sites, designed, built and depl
 
 - **[BeatMarker](https://github.com/Dszae/beatMarker)** <sub>JavaScript · CEP</sub><br/>After Effects panel that analyzes music and places beat markers on the timeline.
 - **[After Effects Downgrader](https://github.com/Dszae/After_effects_downgrade)** <sub>JavaScript · Python</sub><br/>Rewrites RIFX container versions so newer projects and presets open in older releases. [Live](https://dszae.is-a.dev/After_effects_downgrade/)
+- **[Shuddha Voice](https://github.com/Dszae/Shuddha-Voice)** <sub>JavaScript · Web Audio</sub><br/>Voice cleanup in the browser: noise reduction, hum removal, de-esser and LUFS loudness. Nothing is uploaded. [Live](https://dszae.is-a.dev/Shuddha-Voice/)
 
 </td>
 <td width="50%" valign="top">
@@ -125,6 +128,8 @@ Learning tools, browser extensions and live-data sites, designed, built and depl
 - **[Git Visualizer](https://github.com/Dszae/git-visualizer)** <sub>JavaScript · Canvas</sub><br/>Live commit graph, command simulator and guided lessons for learning Git. [Live](https://git-visualizer.dipeshsapkota7.com.np/)
 - **[Sportivo](https://github.com/Dszae/sportivo)** <sub>TypeScript · Next.js</sub><br/>Live scores, fixtures and match discovery for football, cricket and basketball. [Live](https://sportivo.dipeshsapkota7.com.np/)
 - **[ShieldFix](https://github.com/Dszae/ShieldFix)** <sub>TypeScript · Manifest V3</sub><br/>Privacy-first extension that removes anti-adblock walls with one reversible click.
+- **[WaveCursor](https://github.com/Dszae/wavecursor)** <sub>JavaScript · C#</sub><br/>Sine-wave cursor trail, spring ring and pixel rulers for web pages and the Windows desktop. [Live](https://dszae.is-a.dev/wavecursor/)
+- **[Workshop MCQs](https://github.com/Dszae/workshopmcqs)** <sub>React · Vite</sub><br/>ENME 106 practice with explanations, timed exams and saved progress. [Live](https://dszae.is-a.dev/workshopmcqs/)
 
 </td>
 </tr>
