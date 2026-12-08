@@ -115,7 +115,7 @@ Learning tools, browser extensions and live-data sites, designed, built and depl
 **Motion and creative tooling**
 
 - **[BeatMarker](https://github.com/Dszae/beatMarker)** <sub>JavaScript · CEP</sub><br/>After Effects panel that analyzes music and places beat markers on the timeline.
-- **[After Effects Downgrader](https://github.com/Dszae/After_effects_downgrade)** <sub>JavaScript · Python</sub><br/>Rewrites RIFX container versions so newer projects and presets open in older releases. [Live](https://dszae.github.io/After_effects_downgrade/)
+- **[After Effects Downgrader](https://github.com/Dszae/After_effects_downgrade)** <sub>JavaScript · Python</sub><br/>Rewrites RIFX container versions so newer projects and presets open in older releases. [Live](https://dszae.is-a.dev/After_effects_downgrade/)
 
 </td>
 <td width="50%" valign="top">
