@@ -11,7 +11,6 @@ from __future__ import annotations
 
 import base64
 import re
-from datetime import date
 from pathlib import Path
 
 from theme import MONO, ROOT, SANS, Theme, esc, font_faces, text_width
